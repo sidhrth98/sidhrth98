@@ -1,4 +1,4 @@
-# Sidharth Hemachandran 👋
+# Sidharth Hemachandran
 
 **Biomedical Engineer · Medical Robotics · Neural Interfacing & EMG Decomposition · Tech Enthusiast**
 
