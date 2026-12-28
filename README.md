@@ -1,19 +1,21 @@
 # Hi, I’m Sidharth 👋
+---
+**Biomedical Engineer · Medical Robotics · Neural Interfacing & EMG Decomposition · Tech Enthusiast**
 
-**Biomedical Engineer · Medical Robotics · Tech Enthusiast**
-
-My background is in biomedical engineering, with a master’s focus on medical robotics at FAU in Germany. My work spans electromyography (EMG) acquisition and motor unit decomposition.
+- 🔬 Working on **EMG motor unit decomposition**
+- 🎓 Pursuing a master’s in **Medical Engineering** with a focus on **Medical Robotics** at **FAU Erlangen-Nürnberg**
+- 🧠 Interested in **signal processing, EMG acquisition systems, and neural interfacing**
+- 🤖 Exploring **human–robot interaction and robotic systems**
+- 🔧 I enjoy building prototypes with **Arduino, ESP32, and other microcontroller boards**.
+- 🏠 Enthusiastic about **Linux, Automation, and self-hosting**
 
 ## 🔬 Research Highlights
 
-- **EMG acquisition** — Designing measurement setups to record muscle activity and capture movement alongside it.
-- **Motor unit decomposition** — Processing EMG recordings to identify when individual motor units are active.
+- **EMG acquisition systems** — Using surface EMG systems to record muscle activity.
+- **EMG signal processing and analysis** — Preprocessing recordings and interpreting patterns of muscle activation.
+- **EMG motor unit decomposition** — Estimating individual motor unit firing patterns from EMG recordings.
+  
 
-## 🤖 Projects & Interests
-
-- **Master’s project: EMG and hand movement** — Designed an experimental setup to record muscle activity and motion during variable-stiffness hand movements. Used Muovi and Delsys Trigno for EMG acquisition and an ESP32 with an IMU for motion tracking.
-- **Medical robotics** — Interested in how measurements of muscle activity and motion can inform the design of assistive devices.
-- **Linux, open source & self-hosting** — I enjoy discovering open-source projects, trying them out on Linux, and finding useful services I can run myself.
 
 ## 🛠️ Tech Stack
 
@@ -22,9 +24,6 @@ My background is in biomedical engineering, with a master’s focus on medical r
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E76F00)
 
-- **EMG & motion sensing** — Muovi, Delsys Trigno, ESP32 with IMU
-- **CAD & 3D modeling** — Basic modeling in Solid Edge and FreeCAD
-
 ---
 
-*My favorite way to learn a new tool is to get it running and build something with it.*
+*I explore new technologies through hands-on projects, turning ideas into working prototypes.*
