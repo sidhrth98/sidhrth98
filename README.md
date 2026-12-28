@@ -1,5 +1,5 @@
 # Hi, I’m Sidharth 👋
----
+
 **Biomedical Engineer · Medical Robotics · Neural Interfacing & EMG Decomposition · Tech Enthusiast**
 
 - 🔬 Working on **EMG motor unit decomposition**
